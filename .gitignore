@@ -1,0 +1,5 @@
+build/
+pyants
+*.o
+*.mod
+__pycache__/
